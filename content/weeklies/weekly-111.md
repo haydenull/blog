@@ -7,9 +7,9 @@ episode: 111
 
 ## 优化 Vercel 部署的页面在国内的访问
 
-[推荐一下 Vercel 加速节点](https://www.yt-blog.top/9952/)
+[推荐一下 Vercel 加速节点](https://blog.fgx0.cn/9952/)
 
-> 将域名解析从 `cname.vercel.com` 改为 `vercel.cdn.yt-blog.top`
+> 将域名解析从 `cname.vercel.com` 改为 `vercel.cdn.fgx0.cn`
 >
 > 原理类似优选 IP
 
@@ -65,7 +65,7 @@ https://github.com/eidam/cf-workers-status-page
 
 2. 博客加速
 
-将域名解析从 `cname.vercel.com` 改为 `vercel.cdn.yt-blog.top`，加速国内访问。目前测速结果显示国内访问速度从黄色变绿了。
+将域名解析从 `cname.vercel.com` 改为 `vercel.cdn.fgx0.cn`，加速国内访问。目前测速结果显示国内访问速度从黄色变绿了。
 
 ![](https://pocket.haydenhayden.com/blog/202404212022669.png?x-oss-process=image/resize,w_1000,m_lfit)
 
